@@ -1,0 +1,13 @@
+{
+    "users": [
+        { "id" : 1, "name" : "sumeet", "role": "Admin"},
+        { "id" : 2, "name" : "rahul", "role": "User"},
+        { "id" : 3, "name" : "anjali", "role": "Teacher"}
+    ],
+
+    "posts": [
+        { "id": 1, "title": "Post One", "content": "This is the content of post one", "userId": 1 },
+        { "id": 2, "title": "Post Two", "content": "This is the content of post two", "userId": 2 },
+        { "id": 3, "title": "Post Three", "content": "This is the content of post three", "userId": 1 }
+    ]
+}
